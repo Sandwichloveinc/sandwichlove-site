@@ -73,6 +73,14 @@ nav .links a{text-decoration:none;color:var(--navy)}
 .pills{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 22px}
 .pills span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;color:var(--navy)}
 .muted{color:var(--muted)}
+.vid .grid{display:grid;grid-template-columns:1fr 320px;gap:48px;align-items:center}
+.vid .lab{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
+.vid .frame{width:100%;max-width:320px;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--navy);box-shadow:0 14px 34px rgba(14,26,79,.2);margin:0 auto}
+.vid .frame iframe{width:100%;height:100%;border:0;display:block}
+.vid .ph{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font-weight:700;padding:24px}
+.vid .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn.yt{background:#fff;color:var(--navy);border-color:var(--navy)}
+@media(max-width:860px){.vid .grid{grid-template-columns:1fr}}
 /* about */
 .about .grid{display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:start}
 .about img{width:320px;height:320px;border-radius:50%;object-fit:cover;object-position:center;filter:drop-shadow(0 10px 22px rgba(14,26,79,.18))}
@@ -100,7 +108,7 @@ footer .flinks a{text-decoration:none}
 
 <nav><div class="wrap">
   <a class="brand" href="#top">Sandwich Love™ 🥪❤️</a>
-  <div class="links"><a href="#free">Free Tools</a><a href="#kit">The Sandwich Kit™</a><a href="#speaking">Speaking &amp; Partnerships</a><a href="#about">About</a></div>
+  <div class="links"><a href="#free">Free Tools</a><a href="#videos">Videos</a><a href="#kit">The Sandwich Kit™</a><a href="#speaking">Speaking &amp; Partnerships</a><a href="#about">About</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
@@ -140,7 +148,20 @@ footer .flinks a{text-decoration:none}
   </div>
 </div></section>
 
-<section class="sec" id="kit" style="padding-top:8px"><div class="wrap">
+<section class="sec vid" id="videos" style="background:var(--sky)"><div class="wrap grid">
+  <div>
+    <div class="lab">Watch on YouTube</div>
+    <h2>Real moments. Real words. Under a minute.</h2>
+    <p class="muted">Short videos for the Sandwich Generation. One real moment, one thing you can do about it today.</p>
+    <div class="btns">
+      <a class="btn" href="https://www.youtube.com/@sandwichloveinc/shorts" target="_blank" rel="noopener">Watch More Shorts</a>
+      <a class="btn yt" href="https://www.youtube.com/@sandwichloveinc?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    </div>
+  </div>
+  <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/aE9AOq6iYnQ?rel=0&amp;playsinline=1" title="Sandwich Love YouTube Short" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+</div></section>
+
+<section class="sec" id="kit"><div class="wrap">
   <h2>You didn't apply for this job.</h2>
   <p class="muted">No instruction manual. No job description. No orientation.</p>
   <div class="kit">
@@ -228,7 +249,7 @@ footer .flinks a{text-decoration:none}
 <footer><div class="wrap">
   <div class="brand">Sandwich Love™ 🥪❤️</div>
   <div>Empowering the Sandwich Generation one thought at a time!</div>
-  <div class="flinks"><a href="#free">Free Tools</a><a href="#kit">The Sandwich Kit™</a><a href="#speaking">Speaking &amp; Partnerships</a><a href="#about">About</a></div>
+  <div class="flinks"><a href="#free">Free Tools</a><a href="#videos">Videos</a><a href="#kit">The Sandwich Kit™</a><a href="#speaking">Speaking &amp; Partnerships</a><a href="#about">About</a></div>
   <div class="flinks"><a href="https://www.youtube.com/@sandwichloveinc" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/tach-branch-dogans" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:tach@sandwichlove.org">tach@sandwichlove.org</a></div>
   <div>"Say This!" and Sandwich Love™ are trademarks of The Network for Senior Transitions, Inc.<br>© 2026 The Network for Senior Transitions, Inc. All rights reserved.</div>
 </div></footer>

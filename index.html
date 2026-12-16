@@ -254,6 +254,16 @@ footer .flinks a{text-decoration:none}
   <div>"Say This!" and Sandwich Love™ are trademarks of The Network for Senior Transitions, Inc.<br>© 2026 The Network for Senior Transitions, Inc. All rights reserved.</div>
 </div></footer>
 
+<script>
+/* Back button fix: when a visitor returns from a Gumroad product page, the browser can restore this page
+   with Gumroad's checkout layer still covering it (a blank screen). Reload it fresh instead. */
+window.addEventListener('pageshow', function (e) {
+  var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+  if (e.persisted || nav.type === 'back_forward') {
+    if (!sessionStorage.getItem('sl-back-reload')) { sessionStorage.setItem('sl-back-reload', '1'); location.reload(); }
+  } else { sessionStorage.removeItem('sl-back-reload'); }
+});
+</script>
 <script src="https://gumroad.com/js/gumroad.js"></script>
 </body>
 </html>
